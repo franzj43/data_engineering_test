@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!--
+    og:description is the last-resort fallback selector.
+    The scraper extracts the first $XX,XXX.XX pattern from this string.
+  -->
+  <meta property="og:description"
+        content="Bitcoin price today is $85,423.12 USD with a 24-hour trading volume of $35,241,879,104 USD." />
+  <title>Bitcoin price today, BTC to USD live price, marketcap and chart | CoinMarketCap</title>
+</head>
+<body>
+  <div class="sc-container">
+    <!-- Primary target: data-test attribute is more stable than class names -->
+    <div class="priceSection">
+      <div class="priceValue">
+        <span data-test="text-cdp-price-display">$85,423.12</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
